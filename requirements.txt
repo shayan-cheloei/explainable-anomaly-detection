@@ -1,0 +1,25 @@
+# Core
+numpy
+pandas
+scipy
+scikit-learn
+
+# Gradient boosting
+xgboost
+catboost
+
+# Deep learning
+torch
+tab-transformer-pytorch
+
+# Explainability
+shap
+lime
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+jupyter

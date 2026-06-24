@@ -1,0 +1,59 @@
+TabPFN_v2 Model Results
+==================================================
+Timestamp: 20251205_150301
+
+Final Evaluation Metrics:
+Accuracy: 0.8334
+F1 Score: 0.8202
+Precision: 0.8219
+Recall: 0.8334
+
+Classification Report:
+DoS:
+  Precision: 0.4324
+  Recall: 0.1740
+  F1-Score: 0.2481
+  Support: 3271.0
+
+Exploits:
+  Precision: 0.6625
+  Recall: 0.8540
+  F1-Score: 0.7461
+  Support: 8905.0
+
+Fuzzers:
+  Precision: 0.6790
+  Recall: 0.5011
+  F1-Score: 0.5766
+  Support: 4849.0
+
+Generic:
+  Precision: 0.9948
+  Recall: 0.9776
+  F1-Score: 0.9861
+  Support: 11774.0
+
+Normal:
+  Precision: 0.8934
+  Recall: 0.9468
+  F1-Score: 0.9193
+  Support: 18600.0
+
+Reconnaissance:
+  Precision: 0.8299
+  Recall: 0.7530
+  F1-Score: 0.7896
+  Support: 2798.0
+
+macro avg:
+  Precision: 0.7486
+  Recall: 0.7011
+  F1-Score: 0.7110
+  Support: 50197.0
+
+weighted avg:
+  Precision: 0.8219
+  Recall: 0.8334
+  F1-Score: 0.8202
+  Support: 50197.0
+

@@ -1,0 +1,17 @@
+Training XGBoost model...
+XGBoost training completed in 7.19 seconds
+XGBoost Accuracy: 0.8452
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.52      0.09      0.15      3271
+           1       0.66      0.92      0.77      8905
+           2       0.71      0.54      0.61      4849
+           3       1.00      0.98      0.99     11774
+           4       0.90      0.95      0.92     18600
+           5       0.92      0.76      0.83      2798
+
+    accuracy                           0.85     50197
+   macro avg       0.78      0.71      0.71     50197
+weighted avg       0.84      0.85      0.83     50197

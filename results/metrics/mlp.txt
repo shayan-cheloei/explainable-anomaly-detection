@@ -1,0 +1,17 @@
+Training Neural Network (MLP)...
+Neural Network training completed in 412.59 seconds
+MLPClassifier Accuracy: 0.8294
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.41      0.12      0.18      3271
+           1       0.65      0.88      0.75      8905
+           2       0.66      0.51      0.58      4849
+           3       1.00      0.98      0.99     11774
+           4       0.89      0.94      0.91     18600
+           5       0.87      0.69      0.77      2798
+
+    accuracy                           0.83     50197
+   macro avg       0.75      0.69      0.70     50197
+weighted avg       0.82      0.83      0.81     50197

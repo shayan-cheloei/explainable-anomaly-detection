@@ -1,0 +1,17 @@
+Training CatBoost model...
+CatBoost training completed in 3.35 seconds
+CatBoost Accuracy: 0.8334
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.78      0.02      0.03      3271
+           1       0.63      0.94      0.76      8905
+           2       0.70      0.47      0.56      4849
+           3       1.00      0.97      0.99     11774
+           4       0.89      0.94      0.92     18600
+           5       0.89      0.75      0.82      2798
+
+    accuracy                           0.83     50197
+   macro avg       0.81      0.68      0.68     50197
+weighted avg       0.84      0.83      0.81     50197
